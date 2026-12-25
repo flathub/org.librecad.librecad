@@ -58,8 +58,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/LibreCAD/LibreCAD/archive/refs/tags/v2.2.1.6.tar.gz",
-                    "sha256": "d6dfca87786d7507bd55e92f3e2e478f03da6f215cfa01bdcfbdafb20b132c7d"
+                    "url": "https://github.com/LibreCAD/LibreCAD/archive/refs/tags/v2.2.1.7.tar.gz",
+                    "sha256": "6805e20bc3be74266a84e4c6ba3f4614cbdbc701f3bcb6e900e1708fa31d3c3b"
                 },
                 {
                     "type": "patch",
